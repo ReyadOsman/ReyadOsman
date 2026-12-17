@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ReyadOsman
-- 👀 I’m interested in Data science
+- 👀 I’m interested in software engineering
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on Data Science projects
 - 📫 You can reach me throwgh reyadosman@gmail.com
